@@ -1,0 +1,130 @@
+/* 1. Universal selector ile yazı rengini #3c373b yap */
+* {
+  color: #3c373b;
+  box-sizing: border-box; /* tüm elementlerde padding ve border dahil et */
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+h1 {
+  font-family: 'Gaegu', cursive;
+  font-size: 60px; /* 2. yazı karakteri büyüklüğü */
+  text-align: center; /* yazıyı ortala */
+  margin: 20px 0;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Gaegu', cursive;
+  font-size: 30px; /* 3. yazı karakteri büyüklüğü */
+  margin-bottom: 0;
+  padding: 0 10px;
+  clear: both; /* resimlerin yazının içine girmesini engelle */
+}
+
+p {
+  font-size: 16px; /* 4. yazı büyüklüğü */
+  font-family: 'Roboto', sans-serif; /* 4. yazı karakteri */
+  padding: 10px; /* iç boşluk */
+  line-height: 1.4; /* %140 */
+  margin: 0; /* dış boşluk */
+}
+
+img {
+  border-radius: 10px; /* 5. kenarları yuvarla */
+  width: 100%; /* genişliği alanın tamamı */
+}
+
+ul {
+  margin: 0 10px; /* üst-alt 0, sol-sağ 10px */
+  padding: 0; 
+  list-style: none; /* yuvarlak butonları kaldır */
+  line-height: 1.5; /* satır yüksekliği %150 */
+}
+
+.left-img img {
+  width: 200px;
+  float: left;
+  margin-right: 20px; /* metin ile arası 20px */
+}
+
+.right-img img {
+  width: 200px;
+  float: right;
+  margin-left: 20px; /* metin ile arası 20px */
+}
+
+.container {
+  width: 1300px;
+  margin: 0 auto;
+  display: block;
+}
+
+header nav {
+  display: flex;
+  column-gap: 50px;
+  align-items: center;
+  align-content: stretch;
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+header nav a {
+  margin: auto;
+  border: 1px solid lightgray;
+  padding: 15px 40px; /* dikey: 15px, yatay: 40px -> yatay uzunluk arttı */
+  display: inline-block;
+  border-radius: 10px; /* köşeleri biraz daha dikdörtgen */
+  text-decoration: none;
+  background-color: #e79947;
+  color: white;
+  text-align: center;
+  transition: 0.3s;
+  width: auto; /* otomatik genişlik */
+}
+
+
+header nav a:hover {
+  background: white;
+  color: #e79947;
+}
+
+.iletisim-section {
+  border-bottom: 1px dashed black; /* 11. border */
+  padding: 20px 0;
+}
+
+.iletisim-section p {
+  padding: 5px 0;
+}
+
+footer {
+  width: 100%;
+  background: #e79947;
+  border-top: 1px dashed black;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer a {
+  margin: 10px;
+  color: black;
+  text-decoration: underline;
+  transition: 0.3s;
+}
+
+footer nav a:hover {
+  color: white;
+}
+
+footer .copyright {
+  padding: 20px 0;
+  text-align: center;
+}
